@@ -1,0 +1,24 @@
+{
+  "name": "dynamic-metrics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first tsdump analyzer with AI-powered chart generation",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:web": "npm run dev --workspace=web",
+    "build": "npm run build --workspaces",
+    "build:server": "npm run build --workspace=server",
+    "build:web": "npm run build --workspace=web"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
