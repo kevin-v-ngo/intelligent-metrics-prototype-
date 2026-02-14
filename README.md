@@ -2,6 +2,8 @@
 
 Local-first web application for analyzing CockroachDB tsdump files with AI-powered chart generation.
 
+![DynamicMetrics Screenshot](intelligentmetrics.png)
+
 ## Features
 
 - Upload tsdump files (plaintext, gzip, or zip)
